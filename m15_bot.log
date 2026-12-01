@@ -289,3 +289,8 @@
 [2026-12-01 04:40:22]   [big_k2] realized $9767.53 (-2.32%) | mark-to-market $9767.53 (-2.32%) | 0 open | 9 closed, WR 11%
 [2026-12-01 04:40:22]   [big_3leg] realized $9732.47 (-2.68%) | mark-to-market $9732.47 (-2.68%) | 0 open | 27 closed, WR 7%
 [2026-12-01 04:40:22]   [all_k2] realized $9449.95 (-5.50%) | mark-to-market $9466.02 (-5.34%) | 1 open | 20 closed, WR 10%
+[2026-12-01 23:09:07] === M15 tick | 19 coins | last closed bar 2026-12-01 22:45:00 UTC ===
+[2026-12-01 23:09:07]   BTC regime: BEAR -> shorts only (close 59806)
+[2026-12-01 23:09:07]   [big_k2] realized $9767.53 (-2.32%) | mark-to-market $9767.53 (-2.32%) | 0 open | 9 closed, WR 11%
+[2026-12-01 23:09:07]   [big_3leg] realized $9732.47 (-2.68%) | mark-to-market $9732.47 (-2.68%) | 0 open | 27 closed, WR 7%
+[2026-12-01 23:09:07]   [all_k2] realized $9449.95 (-5.50%) | mark-to-market $9482.10 (-5.18%) | 1 open | 20 closed, WR 10%
