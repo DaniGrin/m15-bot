@@ -294,3 +294,14 @@
 [2026-12-01 23:09:07]   [big_k2] realized $9767.53 (-2.32%) | mark-to-market $9767.53 (-2.32%) | 0 open | 9 closed, WR 11%
 [2026-12-01 23:09:07]   [big_3leg] realized $9732.47 (-2.68%) | mark-to-market $9732.47 (-2.68%) | 0 open | 27 closed, WR 7%
 [2026-12-01 23:09:07]   [all_k2] realized $9449.95 (-5.50%) | mark-to-market $9482.10 (-5.18%) | 1 open | 20 closed, WR 10%
+[2026-12-02 18:11:58] === M15 tick | 19 coins | last closed bar 2026-12-02 17:45:00 UTC ===
+[2026-12-02 18:11:58]   BTC regime: BEAR -> shorts only (close 59492)
+[2026-12-02 18:11:58]   [big_k2] ENTER LTC   k=2.0 SHORT @    42.244000  R   1.552133  stop    43.796133  (2026-12-02 15:15:00)
+[2026-12-02 18:11:58]   [big_k2] realized $9767.53 (-2.32%) | mark-to-market $9759.45 (-2.41%) | 1 open | 9 closed, WR 11%
+[2026-12-02 18:11:58]   [big_3leg] ENTER LTC   k=2.0 SHORT @    42.244000  R   1.552133  stop    43.796133  (2026-12-02 15:15:00)
+[2026-12-02 18:11:58]   [big_3leg] ENTER LTC   k=2.5 SHORT @    42.244000  R   1.940166  stop    44.184166  (2026-12-02 15:15:00)
+[2026-12-02 18:11:58]   [big_3leg] ENTER LTC   k=3.0 SHORT @    42.244000  R   2.328199  stop    44.572199  (2026-12-02 15:15:00)
+[2026-12-02 18:11:58]   [big_3leg] realized $9732.47 (-2.68%) | mark-to-market $9725.84 (-2.74%) | 3 open | 27 closed, WR 7%
+[2026-12-02 18:11:58]   [all_k2] ENTER ETC   k=2.0 SHORT @     5.565000  R   0.185891  stop     5.750891  (2026-12-02 13:00:00)
+[2026-12-02 18:11:58]   [all_k2] ENTER LTC   k=2.0 SHORT @    42.244000  R   1.552133  stop    43.796133  (2026-12-02 15:15:00)
+[2026-12-02 18:11:58]   [all_k2] realized $9449.95 (-5.50%) | mark-to-market $9465.36 (-5.35%) | 3 open | 20 closed, WR 10%
