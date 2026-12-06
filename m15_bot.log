@@ -491,3 +491,8 @@
 [2026-12-05 18:16:13]   [all_k2] ENTER DOGE  k=2.0 SHORT @     0.042370  R   0.005776  stop     0.048146  (2026-12-05 13:00:00)
 [2026-12-05 18:16:13]   [all_k2] EXIT  ETH   k=2.0 SHORT @  1355.212433  +1.01R  PnL   +34.07  equity  10670.05  (WR 21/44)  (2026-12-05 17:15:00)
 [2026-12-05 18:16:13]   [all_k2] realized $10670.05 (+6.70%) | mark-to-market $10903.57 (+9.04%) | 9 open | 44 closed, WR 48%
+[2026-12-06 00:21:06] === M15 tick | 19 coins | last closed bar 2026-12-06 00:00:00 UTC ===
+[2026-12-06 00:21:06]   BTC regime: BEAR -> shorts only (close 43148)
+[2026-12-06 00:21:06]   [big_k2] realized $10420.26 (+4.20%) | mark-to-market $10495.76 (+4.96%) | 3 open | 23 closed, WR 57%
+[2026-12-06 00:21:06]   [big_3leg] realized $10456.35 (+4.56%) | mark-to-market $10528.78 (+5.29%) | 9 open | 60 closed, WR 52%
+[2026-12-06 00:21:06]   [all_k2] realized $10670.05 (+6.70%) | mark-to-market $10896.31 (+8.96%) | 9 open | 44 closed, WR 48%
