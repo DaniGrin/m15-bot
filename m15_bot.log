@@ -542,3 +542,8 @@
 [2026-12-08 14:54:00]   [big_3leg] realized $10445.23 (+4.45%) | mark-to-market $10464.03 (+4.64%) | 6 open | 63 closed, WR 51%
 [2026-12-08 14:54:00]   [all_k2] EXIT  AAVE  k=2.0 SHORT @    91.503791  -1.02R  PnL   -34.40  equity  10692.10  (WR 24/50)  (2026-12-08 11:00:00)
 [2026-12-08 14:54:00]   [all_k2] realized $10692.10 (+6.92%) | mark-to-market $10715.71 (+7.16%) | 3 open | 50 closed, WR 48%
+[2026-12-09 01:03:10] === M15 tick | 19 coins | last closed bar 2026-12-09 00:45:00 UTC ===
+[2026-12-09 01:03:10]   BTC regime: BEAR -> shorts only (close 47331)
+[2026-12-09 01:03:10]   [big_k2] realized $10424.60 (+4.25%) | mark-to-market $10437.91 (+4.38%) | 1 open | 25 closed, WR 56%
+[2026-12-09 01:03:10]   [big_3leg] realized $10445.23 (+4.45%) | mark-to-market $10463.26 (+4.63%) | 6 open | 63 closed, WR 51%
+[2026-12-09 01:03:10]   [all_k2] realized $10692.10 (+6.92%) | mark-to-market $10720.32 (+7.20%) | 3 open | 50 closed, WR 48%
