@@ -635,3 +635,11 @@
 [2026-12-15 07:37:15]   [all_k2] ENTER BCH   k=2.0 SHORT @   178.150000  R   6.160298  stop   184.310298  (2026-12-15 05:45:00)
 [2026-12-15 07:37:15]   [all_k2] ENTER AVAX  k=2.0 SHORT @     5.456000  R   0.218036  stop     5.674036  (2026-12-15 06:45:00)
 [2026-12-15 07:37:15]   [all_k2] realized $10692.10 (+6.92%) | mark-to-market $11036.69 (+10.37%) | 14 open | 50 closed, WR 48%
+[2026-12-16 03:11:18] === M15 tick | 19 coins | last closed bar 2026-12-16 02:45:00 UTC ===
+[2026-12-16 03:11:18]   BTC regime: BEAR -> shorts only (close 44785)
+[2026-12-16 03:11:18]   [big_k2] EXIT  LINK  k=2.0 SHORT @     7.141808  -1.04R  PnL   -37.78  equity  10386.82  (WR 14/26)  (2026-12-15 19:15:00)
+[2026-12-16 03:11:18]   [big_k2] realized $10386.82 (+3.87%) | mark-to-market $10456.79 (+4.57%) | 7 open | 26 closed, WR 54%
+[2026-12-16 03:11:18]   [big_3leg] EXIT  LINK  k=2.0 SHORT @     7.141808  -1.04R  PnL   -12.60  equity  10420.36  (WR 32/65)  (2026-12-15 19:15:00)
+[2026-12-16 03:11:18]   [big_3leg] realized $10420.36 (+4.20%) | mark-to-market $10477.73 (+4.78%) | 23 open | 65 closed, WR 49%
+[2026-12-16 03:11:18]   [all_k2] EXIT  LINK  k=2.0 SHORT @     7.141808  -1.04R  PnL   -38.75  equity  10653.35  (WR 24/51)  (2026-12-15 19:15:00)
+[2026-12-16 03:11:18]   [all_k2] realized $10653.35 (+6.53%) | mark-to-market $10815.51 (+8.16%) | 13 open | 51 closed, WR 47%
