@@ -704,3 +704,12 @@
 [2026-12-17 15:22:46]   [all_k2] EXIT  SHIB  k=2.0 SHORT @     0.000003  -1.05R  PnL   -39.12  equity  10332.78  (WR 25/62)  (2026-12-17 14:45:00)
 [2026-12-17 15:22:46]   [all_k2] EXIT  DOGE  k=2.0 SHORT @     0.047214  -1.04R  PnL   -38.90  equity  10293.88  (WR 25/63)  (2026-12-17 15:00:00)
 [2026-12-17 15:22:46]   [all_k2] realized $10293.88 (+2.94%) | mark-to-market $10321.42 (+3.21%) | 5 open | 63 closed, WR 40%
+[2026-12-17 19:51:05] === M15 tick | 19 coins | last closed bar 2026-12-17 19:30:00 UTC ===
+[2026-12-17 19:51:05]   BTC regime: BEAR -> shorts only (close 45922)
+[2026-12-17 19:51:05]   [big_k2] EXIT  XRP   k=2.0 SHORT @     0.779950  -1.05R  PnL   -38.19  equity  10159.55  (WR 14/32)  (2026-12-17 17:00:00)
+[2026-12-17 19:51:05]   [big_k2] realized $10159.55 (+1.60%) | mark-to-market $10170.84 (+1.71%) | 2 open | 32 closed, WR 44%
+[2026-12-17 19:51:05]   [big_3leg] EXIT  XRP   k=2.0 SHORT @     0.779950  -1.05R  PnL   -12.74  equity  10244.45  (WR 32/79)  (2026-12-17 17:00:00)
+[2026-12-17 19:51:05]   [big_3leg] EXIT  SOL   k=3.0 SHORT @    58.323664  -1.03R  PnL   -12.48  equity  10231.97  (WR 32/80)  (2026-12-17 17:00:00)
+[2026-12-17 19:51:05]   [big_3leg] realized $10231.97 (+2.32%) | mark-to-market $10234.48 (+2.34%) | 9 open | 80 closed, WR 40%
+[2026-12-17 19:51:05]   [all_k2] EXIT  XRP   k=2.0 SHORT @     0.779950  -1.05R  PnL   -39.17  equity  10254.71  (WR 25/64)  (2026-12-17 17:00:00)
+[2026-12-17 19:51:05]   [all_k2] realized $10254.71 (+2.55%) | mark-to-market $10293.17 (+2.93%) | 4 open | 64 closed, WR 39%
