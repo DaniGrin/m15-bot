@@ -898,3 +898,9 @@
 [2026-12-25 07:10:34]   [big_k2] realized $10121.47 (+1.21%) | mark-to-market $10122.39 (+1.22%) | 1 open | 33 closed, WR 42%
 [2026-12-25 07:10:34]   [big_3leg] realized $10181.60 (+1.82%) | mark-to-market $10178.93 (+1.79%) | 5 open | 84 closed, WR 38%
 [2026-12-25 07:10:34]   [all_k2] realized $10141.83 (+1.42%) | mark-to-market $10175.72 (+1.76%) | 3 open | 67 closed, WR 37%
+[2026-12-25 14:43:44] === M15 tick | 19 coins | last closed bar 2026-12-25 14:15:00 UTC ===
+[2026-12-25 14:43:44]   BTC regime: BEAR -> shorts only (close 49614)
+[2026-12-25 14:43:44]   [big_k2] realized $10121.47 (+1.21%) | mark-to-market $10123.11 (+1.23%) | 1 open | 33 closed, WR 42%
+[2026-12-25 14:43:44]   [big_3leg] EXIT  ETH   k=2.5 SHORT @  1611.784098  -1.01R  PnL   -11.63  equity  10169.97  (WR 32/85)  (2026-12-25 10:30:00)
+[2026-12-25 14:43:44]   [big_3leg] realized $10169.97 (+1.70%) | mark-to-market $10175.97 (+1.76%) | 4 open | 85 closed, WR 38%
+[2026-12-25 14:43:44]   [all_k2] realized $10141.83 (+1.42%) | mark-to-market $10171.05 (+1.71%) | 3 open | 67 closed, WR 37%
