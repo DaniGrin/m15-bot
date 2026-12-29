@@ -998,3 +998,8 @@
 [2026-12-28 18:16:42]   [all_k2] ENTER LINK  k=2.0 SHORT @     7.434000  R   0.275457  stop     7.709457  (2026-12-28 07:45:00)
 [2026-12-28 18:16:42]   [all_k2] ENTER XLM   k=2.0 SHORT @     0.109684  R   0.003621  stop     0.113305  (2026-12-28 12:00:00)
 [2026-12-28 18:16:42]   [all_k2] realized $10141.83 (+1.42%) | mark-to-market $10248.01 (+2.48%) | 11 open | 67 closed, WR 37%
+[2026-12-29 02:01:19] === M15 tick | 19 coins | last closed bar 2026-12-29 01:45:00 UTC ===
+[2026-12-29 02:01:19]   BTC regime: BEAR -> shorts only (close 48907)
+[2026-12-29 02:01:19]   [big_k2] realized $10121.47 (+1.21%) | mark-to-market $10102.24 (+1.02%) | 5 open | 33 closed, WR 42%
+[2026-12-29 02:01:19]   [big_3leg] realized $10169.97 (+1.70%) | mark-to-market $10163.29 (+1.63%) | 16 open | 85 closed, WR 38%
+[2026-12-29 02:01:19]   [all_k2] realized $10141.83 (+1.42%) | mark-to-market $10130.83 (+1.31%) | 11 open | 67 closed, WR 37%
