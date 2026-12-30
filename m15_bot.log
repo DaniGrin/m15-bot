@@ -1054,3 +1054,8 @@
 [2026-12-30 18:00:44]   [all_k2] EXIT  BCH   k=2.0 SHORT @   184.919238  -1.04R  PnL   -36.71  equity  10031.57  (WR 25/70)  (2026-12-30 11:30:00)
 [2026-12-30 18:00:44]   [all_k2] EXIT  ADA   k=2.0 SHORT @     0.126302  -1.04R  PnL   -36.80  equity   9994.77  (WR 25/71)  (2026-12-30 14:15:00)
 [2026-12-30 18:00:44]   [all_k2] realized $9994.77 (-0.05%) | mark-to-market $10130.56 (+1.31%) | 11 open | 71 closed, WR 35%
+[2026-12-30 23:19:45] === M15 tick | 19 coins | last closed bar 2026-12-30 23:00:00 UTC ===
+[2026-12-30 23:19:45]   BTC regime: BEAR -> shorts only (close 49758)
+[2026-12-30 23:19:45]   [big_k2] realized $10047.98 (+0.48%) | mark-to-market $10031.25 (+0.31%) | 6 open | 35 closed, WR 40%
+[2026-12-30 23:19:45]   [big_3leg] realized $10145.35 (+1.45%) | mark-to-market $10132.58 (+1.33%) | 20 open | 87 closed, WR 37%
+[2026-12-30 23:19:45]   [all_k2] realized $9994.77 (-0.05%) | mark-to-market $9999.75 (-0.00%) | 11 open | 71 closed, WR 35%
