@@ -1034,3 +1034,8 @@
 [2026-12-29 22:46:57]   [all_k2] ENTER LINK  k=2.0 SHORT @     7.354000  R   0.293649  stop     7.647649  (2026-12-29 18:30:00)
 [2026-12-29 22:46:57]   [all_k2] ENTER BCH   k=2.0 SHORT @   178.270000  R   6.612262  stop   184.882262  (2026-12-29 18:30:00)
 [2026-12-29 22:46:57]   [all_k2] realized $10104.98 (+1.05%) | mark-to-market $10166.76 (+1.67%) | 14 open | 68 closed, WR 37%
+[2026-12-30 03:07:42] === M15 tick | 19 coins | last closed bar 2026-12-30 02:45:00 UTC ===
+[2026-12-30 03:07:42]   BTC regime: BEAR -> shorts only (close 48175)
+[2026-12-30 03:07:42]   [big_k2] realized $10084.70 (+0.85%) | mark-to-market $10122.30 (+1.22%) | 7 open | 34 closed, WR 41%
+[2026-12-30 03:07:42]   [big_3leg] realized $10157.65 (+1.58%) | mark-to-market $10204.85 (+2.05%) | 21 open | 86 closed, WR 37%
+[2026-12-30 03:07:42]   [all_k2] realized $10104.98 (+1.05%) | mark-to-market $10180.44 (+1.80%) | 14 open | 68 closed, WR 37%
