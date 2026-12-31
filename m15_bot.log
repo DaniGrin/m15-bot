@@ -1093,3 +1093,9 @@
 [2026-12-31 03:46:14]   [all_k2] ENTER UNI   k=2.0 LONG  @     5.042100  R   0.288785  stop     4.753315  (2026-12-31 01:15:00)
 [2026-12-31 03:46:14]   [all_k2] ENTER BCH   k=2.0 LONG  @   192.020000  R   7.955793  stop   184.064207  (2026-12-31 01:15:00)
 [2026-12-31 03:46:14]   [all_k2] realized $9810.15 (-1.90%) | mark-to-market $9745.38 (-2.55%) | 10 open | 76 closed, WR 33%
+[2026-12-31 11:42:46] === M15 tick | 19 coins | last closed bar 2026-12-31 11:15:00 UTC ===
+[2026-12-31 11:42:46]   BTC regime: BEAR -> shorts only (close 50966)
+[2026-12-31 11:42:46]   [big_k2] realized $9901.00 (-0.99%) | mark-to-market $9875.31 (-1.25%) | 4 open | 39 closed, WR 36%
+[2026-12-31 11:42:46]   [big_3leg] realized $10022.83 (+0.23%) | mark-to-market $9998.65 (-0.01%) | 14 open | 97 closed, WR 33%
+[2026-12-31 11:42:46]   [all_k2] ENTER ATOM  k=2.0 LONG  @     0.986400  R   0.043601  stop     0.942799  (2026-12-31 07:45:00)
+[2026-12-31 11:42:46]   [all_k2] realized $9810.15 (-1.90%) | mark-to-market $9765.72 (-2.34%) | 11 open | 76 closed, WR 33%
