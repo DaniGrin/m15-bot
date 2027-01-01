@@ -1131,3 +1131,12 @@
 [2027-01-01 15:23:38]   [big_k2] realized $9828.95 (-1.71%) | mark-to-market $9844.13 (-1.56%) | 3 open | 41 closed, WR 34%
 [2027-01-01 15:23:38]   [big_3leg] realized $9998.52 (-0.01%) | mark-to-market $10024.24 (+0.24%) | 13 open | 99 closed, WR 32%
 [2027-01-01 15:23:38]   [all_k2] realized $9632.68 (-3.67%) | mark-to-market $9672.57 (-3.27%) | 7 open | 81 closed, WR 31%
+[2027-01-01 21:45:30] === M15 tick | 19 coins | last closed bar 2027-01-01 21:30:00 UTC ===
+[2027-01-01 21:45:30]   BTC regime: BEAR -> shorts only (close 47621)
+[2027-01-01 21:45:30]   [big_k2] ENTER DOGE  k=2.0 SHORT @     0.044850  R   0.001652  stop     0.046502  (2027-01-01 21:15:00)
+[2027-01-01 21:45:30]   [big_k2] realized $9828.95 (-1.71%) | mark-to-market $9881.21 (-1.19%) | 4 open | 41 closed, WR 34%
+[2027-01-01 21:45:30]   [big_3leg] ENTER DOGE  k=2.0 SHORT @     0.044850  R   0.001652  stop     0.046502  (2027-01-01 21:15:00)
+[2027-01-01 21:45:30]   [big_3leg] EXIT  ETH   k=2.5 LONG  @  1570.395630  -1.03R  PnL   -12.05  equity   9986.47  (WR 32/100)  (2027-01-01 21:15:00)
+[2027-01-01 21:45:30]   [big_3leg] realized $9986.47 (-0.14%) | mark-to-market $10052.96 (+0.53%) | 13 open | 100 closed, WR 32%
+[2027-01-01 21:45:30]   [all_k2] ENTER DOGE  k=2.0 SHORT @     0.044850  R   0.001652  stop     0.046502  (2027-01-01 21:15:00)
+[2027-01-01 21:45:30]   [all_k2] realized $9632.68 (-3.67%) | mark-to-market $9767.49 (-2.33%) | 8 open | 81 closed, WR 31%
