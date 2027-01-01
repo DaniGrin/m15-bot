@@ -1120,3 +1120,9 @@
 [2027-01-01 00:02:40]   [big_k2] realized $9828.95 (-1.71%) | mark-to-market $9855.89 (-1.44%) | 3 open | 41 closed, WR 34%
 [2027-01-01 00:02:40]   [big_3leg] realized $9998.52 (-0.01%) | mark-to-market $10028.54 (+0.29%) | 13 open | 99 closed, WR 32%
 [2027-01-01 00:02:40]   [all_k2] realized $9668.10 (-3.32%) | mark-to-market $9733.58 (-2.66%) | 8 open | 80 closed, WR 31%
+[2027-01-01 06:42:20] === M15 tick | 19 coins | last closed bar 2027-01-01 06:15:00 UTC ===
+[2027-01-01 06:42:20]   BTC regime: BEAR -> shorts only (close 49272)
+[2027-01-01 06:42:20]   [big_k2] realized $9828.95 (-1.71%) | mark-to-market $9856.81 (-1.43%) | 3 open | 41 closed, WR 34%
+[2027-01-01 06:42:20]   [big_3leg] realized $9998.52 (-0.01%) | mark-to-market $10029.13 (+0.29%) | 13 open | 99 closed, WR 32%
+[2027-01-01 06:42:20]   [all_k2] EXIT  ATOM  k=2.0 LONG  @     0.942611  -1.03R  PnL   -35.42  equity   9632.68  (WR 25/81)  (2027-01-01 05:00:00)
+[2027-01-01 06:42:20]   [all_k2] realized $9632.68 (-3.67%) | mark-to-market $9714.44 (-2.86%) | 7 open | 81 closed, WR 31%
