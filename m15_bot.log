@@ -1115,3 +1115,8 @@
 [2026-12-31 19:01:00]   [all_k2] ENTER XRP   k=2.0 SHORT @     0.736500  R   0.026106  stop     0.762606  (2026-12-31 16:30:00)
 [2026-12-31 19:01:00]   [all_k2] EXIT  UNI   k=2.0 LONG  @     4.752364  -1.02R  PnL   -35.17  equity   9668.10  (WR 25/80)  (2026-12-31 17:45:00)
 [2026-12-31 19:01:00]   [all_k2] realized $9668.10 (-3.32%) | mark-to-market $9747.64 (-2.52%) | 8 open | 80 closed, WR 31%
+[2027-01-01 00:02:40] === M15 tick | 19 coins | last closed bar 2026-12-31 23:45:00 UTC ===
+[2027-01-01 00:02:40]   BTC regime: BEAR -> shorts only (close 49316)
+[2027-01-01 00:02:40]   [big_k2] realized $9828.95 (-1.71%) | mark-to-market $9855.89 (-1.44%) | 3 open | 41 closed, WR 34%
+[2027-01-01 00:02:40]   [big_3leg] realized $9998.52 (-0.01%) | mark-to-market $10028.54 (+0.29%) | 13 open | 99 closed, WR 32%
+[2027-01-01 00:02:40]   [all_k2] realized $9668.10 (-3.32%) | mark-to-market $9733.58 (-2.66%) | 8 open | 80 closed, WR 31%
